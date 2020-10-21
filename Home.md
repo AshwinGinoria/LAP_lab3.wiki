@@ -1,0 +1,6 @@
+Welcome to the LAP_lab3 wiki!
+About Us
+How to Contribute
+How to Set-up Development Environment
+Features
+Usage
