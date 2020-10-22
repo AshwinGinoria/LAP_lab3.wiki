@@ -1,6 +1,6 @@
 Welcome to the LAP_lab3 wiki!
 * [About Us](https://github.com/AshwinGinoria/LAP_lab3/wiki/About-Us)
 * How to Contribute
-* How to Set-up Development Environment
+* [How to Set-up Development Environment ](https://github.com/AshwinGinoria/LAP_lab3/wiki/How-to-set-up-the-development-environment%3F)
 * Features
 * Usage
