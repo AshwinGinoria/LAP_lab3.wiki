@@ -1,5 +1,3 @@
-# How to Contribute
-
 We are happy to have contributers for helping us build amazing software. Please follow the guidelines given below if you want to contribute. 
 
 ## Reporting Bugs
