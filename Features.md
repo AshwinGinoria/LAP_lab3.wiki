@@ -4,4 +4,4 @@ Following are the features of the app:
 
 **Display word frequencies:** A histogram is displayed with the x-axis labeled as words in the file and y-axis as their frequency.
 
-**Word Cloud:** A word cloud is generated in which the size of words is proportional to their frequency.
+**Word Cloud:** A word cloud is generated in which the size of the word is proportional to its frequency.
