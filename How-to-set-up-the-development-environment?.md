@@ -9,8 +9,8 @@ Here's a guide to [Python installation](https://realpython.com/installing-python
 
 If you have pip installed, use the following commands to download PyQT5
 ```
-	pip install pyQT5
-	pip install pyQT5-tools
+	pip install PyQt5
+	pip install PyQt5-tools
 ```
 Or follow [this](https://pythonbasics.org/install-pyqt).
 
