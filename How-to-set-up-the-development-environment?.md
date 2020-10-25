@@ -7,18 +7,27 @@ We are using Python3 for implementing the features and PyQT5 for creating the gr
 
 Here's a guide to [Python installation](https://realpython.com/installing-python)
 
-If you have pip installed, use the following commands to download PyQT5
+If you have pip installed then skip to next step, If you do not have pip installed then install it using
 ```
-	pip install PyQt5
-	pip install PyQt5-tools
+python get-pip.py --no-index --find-links=/local/copies
 ```
-Or follow [this](https://pythonbasics.org/install-pyqt).
+or follow [this](https://pip.pypa.io/en/stable/installing/) for detailed steps. 
 
+Once pip is installed Install the requirements using  
+```
+	pip install -r requirements.txt
+```
+
+Clone the repository using the [link](https://github.com/AshwinGinoria/LAP_lab3.git) or fork it from [here](https://github.com/AshwinGinoria/LAP_lab3) and start contributing (Assuming you already have git installed in your PC).
+
+Now test if the code is working or not by opening the clone folder and running `python app.pyw`.
+
+## Optional 
+Since we use pep8 code style I recommend you install the black code formatter. It is a very easy to use formatting tool. You can Install black by 
+` pip install black `. There are links to all the documentations and guides below that you can read to get better understanding of the tools and needs of this project.
 
 **References:**
 
-[Python documentation](https://www.python.org/doc) is the official documentation for your python related queries. Refer to [PyQT5 for python](https://doc.qt.io/qtforpython) for a concise tutorial on how to get started with PyQT5.
-
-
-
-Clone the repository using the [link](https://github.com/AshwinGinoria/LAP_lab3.git) or fork it from [here](https://github.com/AshwinGinoria/LAP_lab3) and start contributing.
+* [Python documentation](https://www.python.org/doc) 
+* [PyQT5 documentation](https://www.riverbankcomputing.com/static/Docs/PyQt5/)
+* [Why Black](https://www.mattlayman.com/blog/2018/python-code-black/)
