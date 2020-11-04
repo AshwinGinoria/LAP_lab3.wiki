@@ -1,9 +1,9 @@
-# **The application must be able to Perform the Following:**
+# The application must be able to Perform the Following:
 
 ## Take Input File
-The application should have a file input file button which allows user to select the input text file through a file explorer and displays it's contents on the GUI. 
+The application should have a file input file button which allows user to select the input text file through a file explorer and displays it's contents on the GUI.
 
-## Show text details
+## Extract Information and Show text details
 The application must parse the nouns and pronouns from the input file's contents and show different information about  have a pop up dialog box showing Total words, Words under consideration(**after ignoring prepositions, articles, and pronouns**), Total Different words, Most occurring and Least occurring word.
 
 ## Refresh File
