@@ -6,6 +6,9 @@ The application should have a file input file button which allows user to select
 ## Show text details
 The application must parse the nouns and pronouns from the input file's contents and show different information about  have a pop up dialog box showing Total words, Words under consideration(**after ignoring prepositions, articles, and pronouns**), Total Different words, Most occurring and Least occurring word.
 
+## Refresh File
+The application should provide a refresh button which reloads the contents of the previously specified file into the display box.
+
 ## Check Keywords
 The application should take as input a keyword file (this file will have one word every line) and display all the lines that contain one or more keywords, which are present in the file selected by the user originally.
 
