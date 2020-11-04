@@ -1,5 +1,5 @@
 # Application Design
-The application should have a clean and intuitive GUI with single click execution of all functionality mentioned in the [Requirements Wiki](https://github.com/AshwinGinoria.LAP_lab3/wiki/Requirements).
+The application should have a clean and intuitive GUI with single click execution of all functionality mentioned in the [Requirements Wiki](https://github.com/AshwinGinoria.LAP_lab3/wiki/Requirements). It should take a main input file and a keyword file(optional) as input and show the results of the required operations in the GUI itself. Main input file can be any text file while the keyword file must have one keyword per line.
 
 ## Technologies to be used
 The app runs on Python3 with PyQt5 for the GUI.
